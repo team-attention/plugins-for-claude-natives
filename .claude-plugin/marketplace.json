@@ -75,6 +75,24 @@
       "name": "fetch-tweet",
       "description": "Fetch full tweet text, author info, and engagement data from X/Twitter URLs without authentication (uses FxEmbed)",
       "source": "./plugins/fetch-tweet"
+    },
+    {
+      "name": "kling-ai",
+      "description": "Official Kling AI Global Claude Code plugin for image and video generation through Kling's remote MCP service and bundled skills; uses Global accounts and credits.",
+      "source": {
+        "source": "github",
+        "repo": "klingai-tech/claude-plugin",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "kling-ai-cn",
+      "description": "Official Kling AI China Claude Code plugin for image and video generation through Kling's remote MCP service and bundled skills; uses China accounts and credits.",
+      "source": {
+        "source": "github",
+        "repo": "klingai-tech/claude-plugin-cn",
+        "ref": "main"
+      }
     }
   ]
 }

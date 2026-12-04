@@ -21,6 +21,8 @@ A collection of Claude Code plugins for power users who want to extend Claude Co
   - [team-assemble](#team-assemble) - Dynamic agent team orchestration
   - [podcast](#podcast) - Source-to-YouTube Korean podcast generator
   - [fetch-tweet](#fetch-tweet) - Fetch tweet text and metadata without auth
+  - [kling-ai](#kling-ai) - Official Global Kling plugin for image/video generation
+  - [kling-ai-cn](#kling-ai-cn) - Official China Kling plugin for image/video generation
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -56,6 +58,8 @@ A collection of Claude Code plugins for power users who want to extend Claude Co
 | [team-assemble](./plugins/team-assemble/) | Dynamically assemble expert agent teams for complex tasks using Claude Code's agent teams feature |
 | [podcast](./plugins/podcast/) | Generate Korean podcast episodes from any source with OpenAI TTS and YouTube auto-upload |
 | [fetch-tweet](./plugins/fetch-tweet/) | Fetch full tweet text, author info, and engagement data from X/Twitter URLs without authentication |
+| [kling-ai](https://github.com/klingai-tech/claude-plugin) | Official Kling AI Global plugin for image and video generation; uses Global accounts and credits |
+| [kling-ai-cn](https://github.com/klingai-tech/claude-plugin-cn) | Official Kling AI China plugin for image and video generation; uses China accounts and credits |
 
 ## Plugin Details
 
@@ -525,6 +529,30 @@ python scripts/fetch_tweet.py <url> --json | jq '.tweet.text'
 ```
 
 **Limitations:** Private/deleted tweets cannot be fetched.
+
+---
+
+### kling-ai
+
+**Use Kling AI Global image and video generation from Claude Code.**
+
+This marketplace entry links to the [official Global plugin](https://github.com/klingai-tech/claude-plugin). It connects to Kling's remote MCP service and includes the official plugin's bundled skills. Generation uses a Global Kling account and its credits.
+
+```bash
+/plugin install kling-ai@team-attention-plugins
+```
+
+---
+
+### kling-ai-cn
+
+**Use Kling AI China image and video generation from Claude Code.**
+
+This marketplace entry links to the [official China plugin](https://github.com/klingai-tech/claude-plugin-cn). It connects to Kling's China remote MCP service and includes the official plugin's bundled skills. Generation uses a China Kling account and its credits.
+
+```bash
+/plugin install kling-ai-cn@team-attention-plugins
+```
 
 ---
 
